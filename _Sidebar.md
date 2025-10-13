@@ -3,8 +3,8 @@
 - [Best practices](./Best-practices)
 
 **Recipes**
-- [Detecting iRacing sessions](./Detecting-iRacing-sessions)
-- [Efficient usage in Electron apps](./Efficient-usage-in-Electron-apps)
+- [Detecting iRacing sessions](./Recipe:-Detecting-iRacing-sessions)
+- [Efficient usage in Electron apps](./Recipe:-Efficient-usage-in-Electron-apps)
 
 **Library design**
 - [Package architecture](./Package-architecture)
