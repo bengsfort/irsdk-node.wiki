@@ -1,6 +1,9 @@
-Welcome to the irsdk-node wiki!
+Welcome to the `irsdk-node` wiki!
 
-Here you can find information about the how the irsdk-node package works, how to use it, and how to extend it.
+`irsdk-node` is a node.js library that exposes data from the iRacing SDK via a node C++ addon. The main goals of the library are:
 
-- **Usage**: How to use the library.
-- **Library design**: How the library is structured and architected.
+- Ease of use, ie. simple to use and understand API
+- Performance-oriented implementation
+- Expose type definitions for all data/api's to improve runtime safety and developer experience
+
+Many of these goals are achieved through package architecture and tooling. You can find more information on those, as well as general usage of the library within this wiki. Check the sidebar for available documentation.
