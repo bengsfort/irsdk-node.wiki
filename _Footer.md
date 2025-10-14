@@ -1,1 +1,1 @@
-[Home](/)
+[Home](/bengsfort/irsdk-node/wiki)
