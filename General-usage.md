@@ -45,6 +45,7 @@ function loop(sdk: IRacingSDK): void {
     const telemetry = sdk.getTelemetry();
 
     // Do something with the data
+    // . . .
 
     // Wait for new data
     loop(sdk);
@@ -64,14 +65,15 @@ if (await IRacingSDK.IsSimRunning()) {
   }
 }
 ```
-
-Let's break this down:
+To break this down:
 
 1. Check if iRacing is installed via `IRacingSDK.IsSimRunning()`. This will return false if iRacing is not installed on the current system.
 2. Initialize an instance of the SDK via `new IRacingSDK()`.
 3. Wait for the SDK to be ready via `sdk.ready()`. This involves loading the native SDK module for the current system.
 4. Create a data-loop. This can be done in many ways, either by creating a recursive function or using something like `setTimeout()`.
-  a. Wait for data using `sdk.waitForData(<maxWaitTime>)`. If true, data has been received from the SDK.
+  a. Wait for data using `sdk.waitForData(<maxWaitTime>)`. If it returns true, data has been received from the SDK (ie. an iRacing session is active).
   b. Cache data from the SDK using `sdk.getSessionData()` and `sdk.getTelemetry()`. These are complex calls, so call them once and re-use the result throughout the data loop tick.
 
 That's it! This should give you a working starting point for your app or script. The library is typed, so you can dig through the available telemetry and session variables by checking the type definitions or directly within your code editor.
+
+Check out the [best practices guide](./Best-practices) to learn about easy and common optimisation strategies.
